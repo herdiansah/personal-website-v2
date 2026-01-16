@@ -1,0 +1,225 @@
+{
+  "projects": [
+    {
+      "id": 3,
+      "title": "3D Portfolio Website",
+      "slug": "3d-portfolio-website",
+      "description": "An immersive 3D portfolio experience showcasing web development skills with interactive elements and smooth animations.",
+      "long_description": "A cutting-edge portfolio website built with Three.js and WebGL, featuring 3D graphics, particle systems, interactive animations, and responsive design. This project demonstrates advanced frontend capabilities and creative coding skills.",
+      "featured_image": "",
+      "github_url": "",
+      "live_url": "https://herdiansah.com",
+      "project_order": 3,
+      "is_featured": false,
+      "is_published": true,
+      "category_id": 1,
+      "category_name": "Web Development",
+      "category_slug": "web-development",
+      "category_color": "#00ffff",
+      "technologies": [
+        "CSS3",
+        "JavaScript",
+        "Node.js",
+        "SASS",
+        "Three.js",
+        "WebGL"
+      ],
+      "view_count": 6
+    },
+    {
+      "id": 5,
+      "title": "Evopet Interactive Vending Machine: The Screaming Game",
+      "slug": "evopet-interactive-vending-machine",
+      "description": "The Evopet Interactive Vending Machine was a highly successful brand activation deployed at the Indonesia International Pet Expo 2023 (IIPE 2023).",
+      "long_description": "The Evopet Interactive Vending Machine was a highly successful brand activation deployed at the Indonesia International Pet Expo 2023 (IIPE 2023). The installation transformed a standard product dispenser into an interactive \"Screaming Game\" experience. Its primary objective was to generate buzz, attract attendees to the Evopet booth, and market the client's newest products by requiring a unique, high-energy user interaction to receive a free sample.",
+      "featured_image": "https://herdiansah.com/public/project-images/evopet/project-evopet-01.webp",
+      "github_url": "",
+      "live_url": "https://www.youtube.com/watch?v=IRQXSYOQ7MI&t=34s",
+      "project_order": 5,
+      "is_featured": true,
+      "is_published": true,
+      "category_id": 11,
+      "category_name": "Interactive Vending Machine",
+      "category_slug": "interactive-vending-machine",
+      "category_color": "#00ffff",
+      "technologies": [
+        "CSS3",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "TypeScript"
+      ],
+      "view_count": 36
+    },
+    {
+      "id": 6,
+      "title": "Pestapora 2023 IM3 Interactive Photo Booth",
+      "slug": "pestapora-im3-interactive-photobooth",
+      "description": "The IM3 Interactive Photo Booth was a high-engagement experiential activation deployed at the Pestapora 2023 music festival.",
+      "long_description": "The IM3 Interactive Photo Booth was a high-engagement experiential activation deployed at the Pestapora 2023 music festival. The project’s goal was to deliver a memorable, branded social experience for festival attendees by leveraging cutting-edge photo booth technology and instant digital sharing, reinforcing IM3's presence within the youth and music culture segment.",
+      "featured_image": "https://herdiansah.com/public/project-images/im3/project-im3-01.webp",
+      "github_url": "",
+      "live_url": "https://www.youtube.com/watch?v=yWVeCRB_1-4",
+      "project_order": 6,
+      "is_featured": true,
+      "is_published": true,
+      "category_id": 6,
+      "category_name": "Interactive Game",
+      "category_slug": "interactive-game",
+      "category_color": "#ffbb00",
+      "technologies": [
+        "CSS3",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "REST API",
+        "TensorFlow",
+        "TypeScript"
+      ],
+      "view_count": 34
+    },
+    {
+      "id": 7,
+      "title": "Oatside BFF Interactive Vending Machine",
+      "slug": "oatside-bff-interactive-vending-machine",
+      "description": "The Oatside BFF Interactive Vending Machine was a unique experiential marketing installation designed to promote the Oatside brand through engaging, shared participation.",
+      "long_description": "The Oatside BFF Interactive Vending Machine was a unique experiential marketing installation designed to promote the Oatside brand through engaging, shared participation. Developed as a Best Friend Forever (BFF) concept, this project transformed a standard product dispenser into a memorable, interactive game that required collaborative input from users to unlock and receive a product.\n",
+      "featured_image": "https://herdiansah.com/public/project-images/oatside/project-oatside-01.webp",
+      "github_url": "",
+      "live_url": "https://www.youtube.com/watch?v=q6MmcB9QAmI",
+      "project_order": 7,
+      "is_featured": true,
+      "is_published": true,
+      "category_id": 11,
+      "category_name": "Interactive Vending Machine",
+      "category_slug": "interactive-vending-machine",
+      "category_color": "#00ffff",
+      "technologies": [
+        "CSS3",
+        "JavaScript",
+        "MySQL",
+        "PHP",
+        "REST API",
+        "TensorFlow",
+        "TypeScript"
+      ],
+      "view_count": 41
+    }
+  ],
+  "skills": [
+    {
+      "id": 9,
+      "name": "DevOps/Dockers",
+      "icon": "🐳",
+      "proficiency_level": 4,
+      "category": "infrastructure",
+      "display_order": 1
+    },
+    {
+      "id": 1,
+      "name": "JavaScript/TypeScript",
+      "icon": "🟨",
+      "proficiency_level": 5,
+      "category": "technical",
+      "display_order": 1
+    },
+    {
+      "id": 2,
+      "name": "React/Vue/Angular",
+      "icon": "⚛️",
+      "proficiency_level": 5,
+      "category": "technical",
+      "display_order": 2
+    },
+    {
+      "id": 3,
+      "name": "Three.js/WebGL",
+      "icon": "🎮",
+      "proficiency_level": 4,
+      "category": "technical",
+      "display_order": 3
+    },
+    {
+      "id": 4,
+      "name": "Node.js/Python",
+      "icon": "🟢",
+      "proficiency_level": 4,
+      "category": "technical",
+      "display_order": 4
+    },
+    {
+      "id": 6,
+      "name": "REST API/GraphQL",
+      "icon": "🔌",
+      "proficiency_level": 5,
+      "category": "technical",
+      "display_order": 6
+    }
+  ],
+  "categories": [
+    {
+      "id": 10,
+      "name": "Backend",
+      "slug": "backend",
+      "description": "Backend projects",
+      "color": "#8cff00"
+    },
+    {
+      "id": 8,
+      "name": "Cloud",
+      "slug": "cloud",
+      "description": "Cloud category",
+      "color": "#b52c75"
+    },
+    {
+      "id": 7,
+      "name": "Frontend",
+      "slug": "frontend",
+      "description": "Frontend category",
+      "color": "#a600ff"
+    },
+    {
+      "id": 6,
+      "name": "Interactive Game",
+      "slug": "interactive-game",
+      "description": "Game interactive for Offline Events",
+      "color": "#ffbb00"
+    },
+    {
+      "id": 11,
+      "name": "Interactive Vending Machine",
+      "slug": "interactive-vending-machine",
+      "description": "Experiential marketing installation designed to promote brand through engaging content.",
+      "color": "#00ffff"
+    },
+    {
+      "id": 3,
+      "name": "Machine Learning",
+      "slug": "machine-learning",
+      "description": "AI and machine learning projects",
+      "color": "#ffff00"
+    },
+    {
+      "id": 2,
+      "name": "Mobile Apps",
+      "slug": "mobile-apps",
+      "description": "Native and cross-platform mobile applications",
+      "color": "#ff00ff"
+    },
+    {
+      "id": 5,
+      "name": "UI/UX Design",
+      "slug": "uiux-design",
+      "description": "User interface and experience design",
+      "color": "#ff6b6b"
+    },
+    {
+      "id": 1,
+      "name": "Web Development",
+      "slug": "web-development",
+      "description": "Full-stack web applications and websites",
+      "color": "#00ffff"
+    }
+  ],
+  "last_updated": "2025-12-22T21:45:40.526Z"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "herdiansah-portfolio-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack portfolio website with Node.js backend and MySQL database",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "live-server --port=3000 --open=/index.html",
+    "dev:backend": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "build": "echo 'Build complete - ready for deployment!'",
+    "setup": "npm install && cd backend && npm install",
+    "db:migrate": "cd backend && npm run db:migrate",
+    "db:seed": "cd backend && npm run db:seed",
+    "db:setup": "npm run db:migrate && npm run db:seed"
+  },
+  "keywords": [
+    "portfolio",
+    "3d",
+    "three.js",
+    "webgl",
+    "interactive",
+    "immersive",
+    "frontend",
+    "backend",
+    "nodejs",
+    "mysql",
+    "api"
+  ],
+  "author": "herdiansah",
+  "license": "MIT",
+  "devDependencies": {
+    "@21st-extension/toolbar": "^0.5.14",
+    "concurrently": "^8.2.0",
+    "drizzle-kit": "^0.31.5",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.6"
+  }
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="siteTitle">Herdiansah Portfolio</title>
+    <meta id="siteDescription" name="description" content="Full Stack Developer & Creative Technologist Portfolio">
+
+    <!-- Open Graph Meta Tags for Facebook/LinkedIn/WhatsApp -->
+    <meta property="og:title" content="Herdiansah - Full Stack Developer & Creative Technologist">
+    <meta property="og:description"
+        content="Interactive developer and project manager building seamless, user-centric applications from concept to launch.">
+    <meta property="og:image" content="https://herdiansah.com/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://herdiansah.com">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Herdiansah Portfolio">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Herdiansah - Full Stack Developer & Creative Technologist">
+    <meta name="twitter:description"
+        content="Interactive developer and project manager building seamless, user-centric applications from concept to launch.">
+    <meta name="twitter:image" content="https://herdiansah.com/images/twitter-image.jpg">
+    <meta name="twitter:image:alt" content="Herdiansah Portfolio - 3D Interactive Experience">
+    <meta name="twitter:creator" content="@herdiansah">
+    <meta name="twitter:site" content="@herdiansah">
+
+    <!-- Additional Meta Tags for Social Sharing -->
+    <meta itemprop="name" content="Herdiansah - Full Stack Developer & Creative Technologist">
+    <meta itemprop="description"
+        content="Interactive developer and project manager building seamless, user-centric applications from concept to launch.">
+    <meta itemprop="image" content="https://herdiansah.com/images/og-image.jpg">
+
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://herdiansah.com">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-text">Initializing Data...</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="nav-container">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <h2>HERDIANSAH</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" onclick="trackPageView('home')">Home</a></li>
+                <li><a href="#projects" class="nav-link" onclick="trackPageView('projects')">Projects</a></li>
+                <li><a href="#about" class="nav-link" onclick="trackPageView('about')">About</a></li>
+                <li><a href="#contact" class="nav-link" onclick="trackPageView('contact')">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 3D Canvas Container -->
+    <canvas id="threejs-canvas" class="threejs-canvas"></canvas>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1 id="heroTitle" class="hero-title">
+                    Welcome to My <span class="gradient-text">Digital Universe</span>
+                </h1>
+                <p id="heroSubtitle" class="hero-subtitle">
+                    Full Stack Developer & Creative Technologist
+                </p>
+                <div class="hero-cta">
+                    <button class="cta-button primary">Explore Projects</button>
+                    <button class="cta-button secondary">Get in Touch</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid" id="projects-container">
+                    <!-- Projects will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p id="aboutText">
+                            At the intersection of strategy and code, I build immersive digital worlds. As a project
+                            manager and developer, I architect both the project plan and the application itself,
+                            ensuring a seamless journey from initial concept to a final product that is flawless in
+                            function and captivating in form.
+                        </p>
+                        <div class="skills-grid">
+                            <!-- Skills will be dynamically loaded from database -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p>Ready to create something amazing together? Let's build the future!</p>
+                        <div class="contact-links" id="contactLinks">
+                            <a href="mailto:herdiansah@gmail.com" class="contact-link">
+                                <span class="contact-icon">✉️</span>
+                                herdiansah@gmail.com
+                            </a>
+
+                            <a href="https://github.com/herdiansah" target="_blank" class="contact-link">
+                                <span class="contact-icon">💻</span>
+                                GitHub
+                            </a>
+
+                            <a href="https://linkedin.com/in/herdiansah" target="_blank" class="contact-link">
+                                <span class="contact-icon">💼</span>
+                                LinkedIn
+                            </a>
+
+                            <a href="https://twitter.com/herdiansah" target="_blank" class="contact-link">
+                                <span class="contact-icon">🐦</span>
+                                Twitter
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h3>Send Me a Message</h3>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                        <div id="contactFormStatus" class="form-status"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <!-- Image Slider Section -->
+                <div class="modal-image-slider" id="modal-image-slider">
+                    <div class="slider-container">
+                        <div class="slides-container" id="slides-container">
+                            <!-- Slides will be dynamically inserted here -->
+                        </div>
+                        <!-- Slider Controls -->
+                        <button class="slider-prev" id="slider-prev">&#10094;</button>
+                        <button class="slider-next" id="slider-next">&#10095;</button>
+                        <!-- Slider Indicators -->
+                        <div class="slider-indicators" id="slider-indicators">
+                            <!-- Indicators will be dynamically inserted here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Information -->
+                <div class="modal-info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                    <div class="modal-tech-stack" id="modal-tech"></div>
+                    <div class="modal-links">
+                        <a id="modal-live" href="#" target="_blank" class="modal-link">Live Demo</a>
+                        <a id="modal-github" href="#" target="_blank" class="modal-link">View Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script-backend.js"></script>
+</body>
+
+</html>
