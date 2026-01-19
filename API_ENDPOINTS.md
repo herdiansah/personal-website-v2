@@ -2,7 +2,7 @@
 
 This document outlines the complete API endpoints for the Website Portfolio, based on the backend route definitions and recent updates.
 
-**Last Updated:** October 22, 2025
+**Last Updated:** Februari 22, 2025
 **API Version:** 1.0.0
 **Base URL:** `https://website.com`
 
